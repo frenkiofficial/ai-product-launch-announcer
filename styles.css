@@ -1,0 +1,19 @@
+/* Built by @frenkiofficial — https://github.com/frenkiofficial */
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fdf6ec;color:#241a12}
+header{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding:28px clamp(16px,4vw,44px) 8px;flex-wrap:wrap}
+h1{margin:0;font-size:clamp(26px,4vw,38px);letter-spacing:-.02em}header p{color:#6b5a4a;margin:6px 0 0;max-width:660px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}button{cursor:pointer;border:1px solid #e8d9c4;background:#fff;border-radius:10px;padding:9px 14px;font-weight:600;font:inherit}
+button.primary{background:#c2410c;color:#fff;border-color:#c2410c}button:hover{filter:brightness(.97)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;padding:16px clamp(16px,4vw,44px)}
+.card{background:#fff;border:1px solid #f0e2cd;border-radius:14px;padding:14px}.card span{color:#7a6a58;font-size:13px}.card strong{display:block;font-size:24px;margin-top:4px}
+.toolbar{padding:0 clamp(16px,4vw,44px)}.toolbar div,.toolbar.channels{display:flex;gap:6px;flex-wrap:wrap}.toolbar button.active{background:#241a12;color:#fff}
+main{display:grid;grid-template-columns:1fr 1.25fr;gap:16px;padding:16px clamp(16px,4vw,44px) 24px;align-items:start}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid #f0e2cd;border-radius:14px;padding:18px;margin-bottom:14px}.panel h2{margin:0 0 12px}.panel h3{margin:16px 0 8px}
+.channels{padding:0;margin-bottom:14px}
+label{display:block;font-size:13px;font-weight:600;color:#5c4c3a;margin:10px 0}input,select{width:100%;padding:10px 11px;border:1px solid #e8d9c4;border-radius:10px;font:inherit;margin-top:5px;background:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.check{display:flex;gap:8px;align-items:center}.check input{width:auto;margin:0}
+#checklist{list-style:none;padding:0;margin:0}#checklist li{padding:5px 0;color:#a08c74}#checklist li.ok{color:#166534;font-weight:600}
+.variant{cursor:pointer}.variant h3{margin:0 0 8px}.variant p{margin:0 0 8px;line-height:1.55}.variant small,.meta{color:#7a6a58}
+.bubble{background:#fdeeda;border-radius:14px;padding:14px;line-height:1.55;white-space:pre-wrap}.note{color:#c2410c;font-weight:700;min-height:22px}
+footer{text-align:center;padding:18px;color:#7a6a58}footer a{color:#c2410c;font-weight:700}

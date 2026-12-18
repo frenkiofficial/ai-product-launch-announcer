@@ -1,0 +1,31 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Product Launch Announcer</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><h1>AI Product Launch Announcer</h1><p>One product, every channel. Fill in the launch details once and get ready-to-post announcements for Instagram, WhatsApp, email, and X.</p></div>
+<div class="actions"><button class="primary" id="copyBtn">Copy selected announcement</button><button id="resetBtn">Reset demo</button></div></header>
+<section class="stats">
+<div class="card"><span>Launch readiness</span><strong id="statScore">–</strong></div>
+<div class="card"><span>Channels ready</span><strong id="statChannels">–</strong></div>
+<div class="card"><span>Characters</span><strong id="statChars">–</strong></div>
+<div class="card"><span>Copies made</span><strong id="statCopies">0</strong></div></section>
+<section class="toolbar"><div id="presets"></div></section>
+<main>
+<section class="panel"><h2>Launch details</h2>
+<label>Business name<input id="business" type="text"></label>
+<label>Product name<input id="product" type="text"></label>
+<label>Who it is for<input id="audience" type="text"></label>
+<label>Main benefit<input id="benefit" type="text"></label>
+<div class="grid2"><label>Price ($)<input id="price" type="number" min="0" step="0.01"></label>
+<label>Launch discount (%)<input id="discount" type="number" min="0" max="80"></label></div>
+<div class="grid2"><label>Promo code<input id="code" type="text"></label>
+<label>Launch day<input id="launchDay" type="text"></label></div>
+<label>Tone<select id="tone"><option>Excited</option><option>Professional</option><option>Playful</option></select></label>
+<label class="check"><input id="earlyBird" type="checkbox"> Early-bird bonus for the first 50 orders</label>
+<h3>Readiness checklist</h3><ul id="checklist"></ul></section>
+<section><div class="toolbar channels" id="channels"></div>
+<aside class="panel preview"><h2 id="previewTitle">Preview</h2><p id="previewText" class="bubble"></p>
+<p class="meta" id="previewMeta"></p><p id="copyNote" class="note"></p></aside>
+<div id="allChannels"></div></section>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
